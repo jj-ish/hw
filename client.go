@@ -21,9 +21,9 @@ func main() {
 		os.Exit(1)
 	}
 	if response != "OK\n" {
-		fmt.Println("Success")
-	} else {
 		fmt.Println("Wrong response:", response)
+	} else {
+		fmt.Println("Success")
 	}
 
 }
